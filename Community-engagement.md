@@ -1,11 +1,15 @@
 # About
-
-Ways to engage with the SDK: 
+ 
 * Chat with us on the Dapr [Discord](https://aka.ms/dapr-discord) in the #js-sdk channel
 * Subscribe to the [dapr-js-sdk Google Group](https://groups.google.com/g/dapr-js-sdk/) for access to calendars
-* Join our weekly community calls (see [Community calls](.)) 
+* Join our weekly community calls (see [Community calls](https://github.com/dapr/js-sdk/wiki/Community-engagement#community-calls)) 
 
 ## Community calls
+
+We meet every week to discuss recent issues and pull requests, get feedback on ideas, etc. We also use this call to plan for any upcoming milestones/releases. 
+
+- [Meeting link](https://tinyurl.com/49k76vre) - you can join us here, it's the same link for all calls.
+- [Meeting agenda](https://docs.google.com/document/d/1z3_BHmFAhBlf0WFMzZDGd0EjVQx9ALg-JQvRvOTEoFk/edit?usp=sharing) - Google Doc with meeting notes and agenda.
 
 ## Code of conduct
 
