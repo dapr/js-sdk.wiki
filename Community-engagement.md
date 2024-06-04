@@ -6,7 +6,7 @@
 
 ## Community calls
 
-We meet every week to discuss recent issues and pull requests, get feedback on ideas, etc. We also use this call to plan for any upcoming milestones/releases. 
+We meet the first Tuesday of every month to discuss recent issues and pull requests, get feedback on ideas, etc. We also use this call to plan for any upcoming milestones/releases. 
 
 - [Meeting schedule](https://calendar.google.com/calendar/embed?src=4222fc0adea063ac26258ada64984bac7992a6c3da11da5ca50c6772ffc8df94%40group.calendar.google.com&ctz=Asia%2FKolkata) - Google calendar with the meeting schedule.
 - [Meeting link](https://tinyurl.com/49k76vre) - you can join us here, it's the same link for all calls.
